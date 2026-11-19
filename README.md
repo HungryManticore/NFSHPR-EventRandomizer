@@ -141,6 +141,9 @@ the repository root in an *x64 Native Tools Command Prompt*.
 MIT. See [LICENSE](LICENSE). Dear ImGui keeps its own licence in `third_party/imgui/LICENSE.txt`.
 Not affiliated with Electronic Arts or Criterion Games.
 
+# Special thanks
+ThirteenAG for the [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)
+
 ## AI disclosure
 
 The script was built using Claude.
